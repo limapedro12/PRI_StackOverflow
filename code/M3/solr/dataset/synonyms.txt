@@ -1,0 +1,11 @@
+js, javascript
+python, py
+cpp, c++, c plus plus
+rust, rs
+go, golang
+haskell, hs
+java, jvm, jar
+ruby, rb
+php, hypertext preprocessor
+ts, typescript
+c#, c sharp
